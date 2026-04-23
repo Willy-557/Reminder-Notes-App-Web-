@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Reminder Notes</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container" id="putih">
+            <div class="item">
+                <h1 id="header">Reminder Notes</h1>
+                <input class="isi panjang" type="text" id="title" name="title" placeholder="Title" required> <br>
+                <textarea class="isi panjang" name="notes" id="notes" placeholder="Notes" required></textarea> <br>
+                <select class="isi panjang" name="kategori" id="kategori"> <br>
+                    <option value="Kuliah" selected>Kuliah</option>
+                    <option value="Pekerjaan">Pekerjaan</option>
+                    <option value="Pribadi">Pribadi</option>
+                    <option value="Organisasi">Organisasi</option>
+                    <option value="Deadline Proyek">Deadline Proyek</option>
+                </select>
+                <select class="isi panjang" name="status" id="status"> <br>
+                    <option value="Low" selected>Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+                <input class="isi panjang" id="waktu" type="datetime-local" name="party-date" placeholder="mm/dd/yyyy --:-- --"/  required>
+                <button class="isi panjang isianKotak" id="btnClick" type="button" onclick="addNotes()">Tambah</button>
+                <input class="isi panjang" type="text" id="addCategory" name="addCategory" placeholder="Tambah Kategori"> <br>
+                <button class="isi panjang isianKotak" id="btnClick" type="button" onclick="addCategory()">Tambah</button>
+
+                <table class="panjang1" border="0" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th class="bgBiru">No</th>
+                            <th class="bgBiru">Title</th>
+                            <th class="bgBiru">Notes</th>
+                            <th class="bgBiru">Kategori</th>
+                            <th class="bgBiru">Prioritas</th>
+                            <th class="bgBiru">Waktu</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="hasil"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

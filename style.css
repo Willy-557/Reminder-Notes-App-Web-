@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #E3F2FD;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
+    background-color: white;
+    margin-top: 120px;
+}
+
+#header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2196F3;
+}
+
+#putih {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.col90 {
+    width: 100%;
+}
+
+.isi {
+    padding: 10px 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.panjang {
+    max-width: 1000px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.panjang1 {
+    max-width: 1000px;
+    width: 100%;
+}
+
+.panjang2 {
+    max-width: 1000px;
+    width: 100%;
+    padding: 10px;
+}
+
+.isianKotak {
+    color: white;
+    background-color: #2196F3;
+    border: none;
+}
+
+#hasil {
+    text-align: center;
+    background-color: white;
+}
+
+.bgBiru {
+    background-color: #2196F3;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+
+td {
+    border: 1px solid #2196F3;
+    padding: 10px;
+}
